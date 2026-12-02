@@ -1,9 +1,13 @@
-const r = 10;
-let pi = 3.14
+const r = 10
+const y = r % 7
 
-if (r % 7 === 0) {
+let pi = 0
+
+if (y === 0) {
   pi = 22/7
-} 
+} else {
+  pi = 3.14
+}
 
 const luas = pi * r * r
 const keliling = pi * r * 2
