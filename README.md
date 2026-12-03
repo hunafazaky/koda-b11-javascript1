@@ -11,6 +11,7 @@ Nilai default lingkaran sudah ditentukan, namun Anda dapat menentukan nilai radi
 ```js
 const myOwnRadius = 21
 circle.radius = myOwnRadius
+console.log(circle.radius)
 ```
 
 ### Mendapatkan nilai pi paling efektif
