@@ -1,4 +1,4 @@
-const nilaiPi = function(r) {
+const piValue = function(r) {
   if (r % 7 === 0) {
     return 22/7
   } else {
@@ -6,22 +6,22 @@ const nilaiPi = function(r) {
   }
 }
 
-const hitungLuas = function(pi, r) {
+const areaCount = function(pi, r) {
   return pi * r * r
 }
 
-const hitungKeliling = function(pi, r) {
+const circumferenceCount = function(pi, r) {
   return pi * r * 2
 }
 
-const tampilkanHasil = function(luas, keliling) {
-  console.log(`Luas = ${luas}`)
-  console.log(`Keliling = ${keliling}`)
+const displayResult = function(area, circumference) {
+  console.log(`Area = ${area}`)
+  console.log(`Circumference = ${circumference}`)
 }
 
 const r = 10
-const pi = nilaiPi(r)
-const luas = hitungLuas(pi, r)
-const keliling = hitungKeliling(pi, r)
+const pi = piValue(r)
+const area = areaCount(pi, r)
+const circumference = circumferenceCount(pi, r)
 
-tampilkanHasil(luas, keliling)
+displayResult(area, circumference)
