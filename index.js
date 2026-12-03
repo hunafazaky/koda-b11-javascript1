@@ -6,12 +6,22 @@ const nilaiPi = function(r) {
   }
 }
 
-const hitungLuas = function(r) {
-  return nilaiPi(r) * r * r
-}
-const hitungKeliling = function(r) {
-  return nilaiPi(r) * r * 2
+const hitungLuas = function(pi, r) {
+  return pi * r * r
 }
 
-console.log(hitungLuas(7));
-console.log(hitungKeliling(7));
+const hitungKeliling = function(pi, r) {
+  return pi * r * 2
+}
+
+const tampilkanHasil = function(luas, keliling) {
+  console.log(`Luas = ${luas}`)
+  console.log(`Keliling = ${keliling}`)
+}
+
+const r = 10
+const pi = nilaiPi(r)
+const luas = hitungLuas(pi, r)
+const keliling = hitungKeliling(pi, r)
+
+tampilkanHasil(luas, keliling)
