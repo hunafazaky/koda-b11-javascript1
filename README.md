@@ -2,7 +2,13 @@
 
 ## Penjelasan
 
+### Tentang kode
+
 Ini adalah program perhitungan yang berhubungan dengan lingkaran. Anda dapat mengambil nilai pi terbaik, mengambil nilai luas atau keliling, dan menampilkan nilai luas dan keliling ke dalam konsol berdasarkan nilai radius yang Anda inginkan.
+
+### Penjelasan kode
+
+Kode ini dibuat menggunakan JavaScript function dengan sistem callback. Fungsi "areaCount" dan "circumferenceCount" membutuhkan fungsi "piValue" yang dikirim melalui parameter bersama dengan nilai radius, sedangkan fungsi "displayResult" membutuhkan nilai radius, callback "piValue" dan callback antara "areaCount" atau "circumferenceCount" agar dapat berjalan.
 
 ### Mendapatkan nilai pi paling efektif
 
