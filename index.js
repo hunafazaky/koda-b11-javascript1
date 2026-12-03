@@ -1,33 +1,35 @@
-const circle = {
-  radius: 10,
-  piValue: function() {
-    if (this.radius % 7 === 0) {
-      return 22/7
-    } else {
-      return 3.14
-    }
-  }, 
-  areaCount: function() {
-    return this.piValue() * this.radius * this.radius
-  },
-  circumferenceCount: function() {
-    return this.piValue() * this.radius * 2
-  },
-  displayResult: function() {
-    console.log("-------------------------")
-    console.log(`| Radius = ${this.radius}`)
-    console.log(`| Area = ${this.areaCount()}`)
-    console.log(`| Circumference = ${this.circumferenceCount()}`)
+const piValue = function(radius) {
+  if (radius % 7 === 0) {
+    return 22/7
+  } else {
+    return 3.14
   }
 }
 
-// Default radius = 10
-circle.displayResult()
+const areaCount = function(callback, radius) {
+  return {
+    label: "Area",
+    value: callback(radius) * radius * radius
+  }
+}
 
-// Change radius = 7
-circle.radius = 7
-circle.displayResult()
+const circumferenceCount = function(callback, radius) {
+  return {
+    label: "circumference",
+    value: callback(radius) * radius * 2
+  }
+}
 
-// Change radius = 21
-circle.radius = 21
-circle.displayResult()
+const displayResult = function(radius, pi, formula) {
+  const data = formula(pi, radius)
+  console.log(`The ${data.label} of a circle with radius ${radius} = ${data.value}`)
+  console.log("--------------------------------------------------");
+}
+
+displayResult(10, piValue, circumferenceCount)
+
+displayResult(21, piValue, circumferenceCount)
+
+displayResult(20, piValue, areaCount)
+
+displayResult(49, piValue, areaCount)
