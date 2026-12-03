@@ -29,7 +29,7 @@ Untuk mendapatkan nilai luas lingkaran, Anda dapat menggunakan kode berikut:
 
 ```js
 const area = circle.areaCount()
-console.log(araa)
+console.log(area)
 ```
 
 ### Mendapatkan nilai keliling lingkaran
