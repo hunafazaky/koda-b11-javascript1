@@ -1,27 +1,23 @@
-const piValue = function(r) {
-  if (r % 7 === 0) {
-    return 22/7
-  } else {
-    return 3.14
+const circle = {
+  radius: 10,
+  piValue: function() {
+    if (this.radius % 7 === 0) {
+      return 22/7
+    } else {
+      return 3.14
+    }
+  }, 
+  areaCount: function() {
+    return this.piValue() * this.radius * this.radius
+  },
+  circumferenceCount: function() {
+    return this.piValue() * this.radius * 2
+  },
+  displayResult: function() {
+    console.log(`Area = ${this.areaCount()}`)
+    console.log(`Circumference = ${this.circumferenceCount()}`)
   }
 }
 
-const areaCount = function(pi, r) {
-  return pi * r * r
-}
-
-const circumferenceCount = function(pi, r) {
-  return pi * r * 2
-}
-
-const displayResult = function(area, circumference) {
-  console.log(`Area = ${area}`)
-  console.log(`Circumference = ${circumference}`)
-}
-
-const r = 10
-const pi = piValue(r)
-const area = areaCount(pi, r)
-const circumference = circumferenceCount(pi, r)
-
-displayResult(area, circumference)
+circle.radius = 7
+circle.displayResult()
