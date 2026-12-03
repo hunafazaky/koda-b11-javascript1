@@ -1,16 +1,17 @@
-const r = 10
-const y = r % 7
-
-let pi = 0
-
-if (y === 0) {
-  pi = 22/7
-} else {
-  pi = 3.14
+const nilaiPi = function(r) {
+  if (r % 7 === 0) {
+    return 22/7
+  } else {
+    return 3.14
+  }
 }
 
-const luas = pi * r * r
-const keliling = pi * r * 2
+const hitungLuas = function(r) {
+  return nilaiPi(r) * r * r
+}
+const hitungKeliling = function(r) {
+  return nilaiPi(r) * r * 2
+}
 
-console.log(luas);
-console.log(keliling);
+console.log(hitungLuas(7));
+console.log(hitungKeliling(7));
