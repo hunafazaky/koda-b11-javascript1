@@ -8,15 +8,15 @@ Ini adalah program perhitungan yang berhubungan dengan lingkaran. Anda dapat men
 
 ### Penjelasan kode
 
-Kode ini dibuat menggunakan JavaScript function dengan sistem callback. Fungsi ***areaCount*** dan ***circumferenceCount*** membutuhkan fungsi ***piValue*** yang dikirim melalui parameter bersama dengan nilai radius, sedangkan fungsi ***displayResult*** membutuhkan nilai radius, callback ***piValue*** dan callback antara ***areaCount*** atau ***circumferenceCount*** agar dapat berjalan.
+Kode ini dibuat menggunakan JavaScript function dengan sistem callback. Fungsi `areaCount` dan `circumferenceCount` membutuhkan fungsi `piValue` yang dikirim melalui parameter bersama dengan nilai radius, sedangkan fungsi `displayResult` membutuhkan nilai radius, callback `piValue` dan callback antara `areaCount` atau `circumferenceCount` agar dapat berjalan.
 
 ### Mendapatkan nilai pi paling efektif
 
 Untuk mendapatkan nilai pi yang efektif untuk radius yang sudah ditentukan, Anda dapat mendapatkannya dengan kode berikut:
 
 ```js
-const pi = piValue(10)
-console.log(pi)
+const pi = piValue(10);
+console.log(pi);
 ```
 
 ### Mendapatkan nilai luas lingkaran
@@ -24,8 +24,8 @@ console.log(pi)
 Untuk mendapatkan nilai luas lingkaran, Anda dapat menggunakan kode berikut:
 
 ```js
-const area = areaCount(piValue, 10)
-console.log(area.value)
+const area = areaCount(piValue, 10);
+console.log(area.value);
 ```
 
 ### Mendapatkan nilai keliling lingkaran
@@ -33,8 +33,8 @@ console.log(area.value)
 Untuk mendapatkan nilai keliling lingkaran, Anda dapat menggunakan kode berikut:
 
 ```js
-const circumference = circumferenceCount(piValue, 10)
-console.log(circumference.value)
+const circumference = circumferenceCount(piValue, 10);
+console.log(circumference.value);
 ```
 
 ### Menampilkan hasil luas dan keliling pada konsol
@@ -42,8 +42,8 @@ console.log(circumference.value)
 Untuk menampilkan hasil luas dan keliling dari radius yang diberikan, Anda dapat menggunakan kode berikut:
 
 ```js
-displayResult(10, piValue, circumferenceCount)
-displayResult(10, piValue, areaCount)
+displayResult(10, piValue, circumferenceCount);
+displayResult(10, piValue, areaCount);
 ```
 
 ---
@@ -54,15 +54,15 @@ displayResult(10, piValue, areaCount)
 
 flowchart TB
   Start@{ shape: circle, label: Start}
-  Input1@{ shape: lean-r, label: r}
-  Proses1@{ shape: rect, label: y = r % 7}
+  Input1@{ shape: lean-r, label: radius}
+  Proses1@{ shape: rect, label: y = radius % 7}
   Cabang1@{ shape: diamond, label: y == 0}
   Proses2@{ shape: rect, label: pi = 22/7}
   Proses3@{ shape: rect, label: pi = 3.14}
-  Proses4@{ shape: rect, label: Luas = pi * r * r}
-  Proses5@{ shape: rect, label: Keliling = pi * r * 2}
-  Hasil3@{ shape: lean-r, label: Luas}
-  Hasil4@{ shape: lean-r, label: Keliling}
+  Proses4@{ shape: rect, label: area = pi * radius * radius}
+  Proses5@{ shape: rect, label: circumference = pi * radius * 2}
+  Hasil3@{ shape: lean-r, label: area}
+  Hasil4@{ shape: lean-r, label: circumference}
   Stop@{ shape: dbl-circ, label: "Stop" }
 
   Start ---> Input1
